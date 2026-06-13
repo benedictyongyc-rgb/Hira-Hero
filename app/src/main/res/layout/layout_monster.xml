@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="@dimen/monster_box_width"
+        android:layout_height="@dimen/monster_box_height"
+        android:background="@drawable/red_dialog_box"
+        tools:ignore="TextSizeCheck">
+
+        <TextView
+            android:id="@+id/txtMonsterChar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/gajraj_one"
+            android:text="@string/txtMonsterChar"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/monster_char_size"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/imgMonster"
+        android:layout_width="@dimen/monster_img_size"
+        android:layout_height="@dimen/monster_img_size"
+        android:contentDescription="@string/imgGoblin"
+        android:scaleType="fitCenter"
+        android:src="@drawable/goblin" />
+
+</LinearLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Primary content layout: contains text and progress bar -->
+    <LinearLayout
+        android:id="@+id/main_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#79BAEC"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- BOUND: Changed alpha to 1f natively so it is visible during the download sequence -->
+        <ImageView
+            android:id="@+id/flashView"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:alpha="1"
+            android:contentDescription="@string/flashView"
+            android:src="@mipmap/ic_launcher_hh"
+            tools:ignore="ImageContrastCheck"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:fontFamily="@font/keinan_maru_pop"
+            android:gravity="center"
+            android:shadowColor="#FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="25"
+            android:stateListAnimator="@android:anim/accelerate_decelerate_interpolator"
+            android:text="@string/txtName"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/text_title_large"
+            android:textStyle="bold"
+            tools:ignore="TextContrastCheck" />
+
+        <TextView
+            android:id="@+id/txtPercent"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/naganoshi"
+            android:shadowColor="#FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="25"
+            android:text="@string/_0"
+            android:textColor="#424242"
+            android:textSize="@dimen/text_body_medium"
+            tools:ignore="TextSizeCheck" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="250dp"
+            android:layout_height="20dp"
+            android:max="100"
+            android:progressDrawable="@drawable/hirahero_icon1"
+            android:progressTint="#EBE5E5" />
+
+    </LinearLayout>
+
+    <!-- Top cinematic layer: covers the whole screen -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/splashRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:visibility="visible">
+
+        <!-- Black background view used for intro fade and final transition -->
+        <View
+            android:id="@+id/bgView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#000000"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="VisualLintBounds" />
+
+        <!-- Hero image that covers the whole screen -->
+        <ImageView
+            android:id="@+id/imgFlashHero"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:alpha="0"
+            android:contentDescription="@string/imgFlashHero"
+            android:scaleType="centerCrop"
+            android:src="@drawable/flashbang_hero"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/flashbang_hero" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

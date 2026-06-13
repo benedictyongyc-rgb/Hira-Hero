@@ -1,0 +1,1216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/brick_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <TextView
+                android:id="@+id/textMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/gajraj_one"
+                android:shadowColor="#FFFFFF"
+                android:shadowRadius="15"
+                android:text="@string/txtModeTitle"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_title_large"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtModeSelect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small"
+                android:fontFamily="@font/gajraj_one"
+                android:shadowColor="#FFFFFF"
+                android:shadowRadius="20"
+                android:text="@string/txtModeSelect"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_body_medium"
+                tools:ignore="TextContrastCheck" />
+
+            <!-- SEION SECTION -->
+            <Button
+                android:id="@+id/btnSeion"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hero_image_height"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/seion_button"
+                android:contentDescription="@string/btnSeion"
+                android:shadowColor="#00F5FD"
+                android:shadowRadius="20"
+                app:backgroundTint="@null"
+                android:maxWidth="@dimen/button_max_width" />
+
+            <LinearLayout
+                android:id="@+id/descLayoutSeion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="400dp"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/seion_castle"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/screen_padding"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/gajraj_one"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/txtSeion"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:fontFamily="@font/pixelify_sans"
+                    android:lineSpacingExtra="4dp"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/descSeion"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_body_small"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutSeionCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <Button
+                    android:id="@+id/btnA"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnA" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutA"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descA" />
+
+                    <Button
+                        android:id="@+id/btnStartA"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnK"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnK" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutK"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descK" />
+
+                    <Button
+                        android:id="@+id/btnStartK"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnS"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnS" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutS"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descS" />
+
+                    <Button
+                        android:id="@+id/btnStartS"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnT"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnT" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutT"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descT" />
+
+                    <Button
+                        android:id="@+id/btnStartT"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnN"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnN" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutN"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descN" />
+
+                    <Button
+                        android:id="@+id/btnStartN"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnH"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnH" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutH"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descH" />
+
+                    <Button
+                        android:id="@+id/btnStartH"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnM"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnM" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutM"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descM" />
+
+                    <Button
+                        android:id="@+id/btnStartM"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descY" />
+
+                    <Button
+                        android:id="@+id/btnStartY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnR"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnR" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutR"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descR" />
+
+                    <Button
+                        android:id="@+id/btnStartR"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnWN"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#00E3FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnWN" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutWN"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/seion_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descWN" />
+
+                    <Button
+                        android:id="@+id/btnStartWN"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- DAKUON SECTION -->
+            <Button
+                android:id="@+id/btnDakuon"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hero_image_height"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/dakuon_button"
+                android:contentDescription="@string/btnDakuon"
+                android:shadowColor="#FF0000"
+                android:shadowRadius="20"
+                app:backgroundTint="@null"
+                android:maxWidth="@dimen/button_max_width" />
+
+            <LinearLayout
+                android:id="@+id/descLayoutDakuon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="400dp"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/dakuon_castle"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/screen_padding"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/gajraj_one"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/txtDakuon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:fontFamily="@font/pixelify_sans"
+                    android:lineSpacingExtra="4dp"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/descDakuon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_body_small"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutDakuonCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <Button
+                    android:id="@+id/btnG"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#FF0000"
+                    android:shadowRadius="15"
+                    android:text="@string/btnG" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutG"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/dakuon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descG" />
+
+                    <Button
+                        android:id="@+id/btnStartG"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnZ"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#FF0000"
+                    android:shadowRadius="15"
+                    android:text="@string/btnZ" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutZ"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/dakuon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descZ" />
+
+                    <Button
+                        android:id="@+id/btnStartZ"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnD"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#FF0000"
+                    android:shadowRadius="15"
+                    android:text="@string/btnD" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutD"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/dakuon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descD" />
+
+                    <Button
+                        android:id="@+id/btnStartD"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnB"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#FF0000"
+                    android:shadowRadius="15"
+                    android:text="@string/btnB" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/dakuon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descB" />
+
+                    <Button
+                        android:id="@+id/btnStartB"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- HANDAKUON SECTION -->
+            <Button
+                android:id="@+id/btnHandakuon"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hero_image_height"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/handakuon_button"
+                android:contentDescription="@string/btnHandakuon"
+                android:shadowColor="#5A00FF"
+                android:shadowRadius="20"
+                app:backgroundTint="@null"
+                android:maxWidth="@dimen/button_max_width" />
+
+            <LinearLayout
+                android:id="@+id/descLayoutHandakuon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="400dp"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/handakuon_castle"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/screen_padding"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/gajraj_one"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/txtHandakuon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:fontFamily="@font/pixelify_sans"
+                    android:lineSpacingExtra="4dp"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/descHandakuon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_body_small"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutHandakuonCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <Button
+                    android:id="@+id/btnP"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#0026FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnP" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/handakuon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descP" />
+
+                    <Button
+                        android:id="@+id/btnStartP"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold"
+                        tools:ignore="TooManyViews" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- YOON SECTION -->
+            <Button
+                android:id="@+id/btnYoon"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hero_image_height"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/yoon_button"
+                android:contentDescription="@string/btnYoon"
+                android:shadowColor="#DA00FF"
+                android:shadowRadius="20"
+                app:backgroundTint="@null"
+                android:maxWidth="@dimen/button_max_width" />
+
+            <LinearLayout
+                android:id="@+id/descLayoutYoon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="400dp"
+                android:layout_marginTop="@dimen/margin_small"
+                android:background="@drawable/yoon_castle"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/screen_padding"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/gajraj_one"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/txtYoon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:fontFamily="@font/pixelify_sans"
+                    android:lineSpacingExtra="4dp"
+                    android:shadowColor="#000000"
+                    android:shadowRadius="15"
+                    android:text="@string/descYoon"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_body_small"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutYoonCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <Button
+                    android:id="@+id/btnKY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnKY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutKY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descKY" />
+
+                    <Button
+                        android:id="@+id/btnStartKY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnGY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnGY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutGY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descGY" />
+
+                    <Button
+                        android:id="@+id/btnStartGY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnSH"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnSH" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutSH"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descSH" />
+
+                    <Button
+                        android:id="@+id/btnStartSH"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnJ"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnJ" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutJ"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descJ" />
+
+                    <Button
+                        android:id="@+id/btnStartJ"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnCH"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnCH" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutCH"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descCH" />
+
+                    <Button
+                        android:id="@+id/btnStartCH"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnNY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnNY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutNY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descNY" />
+
+                    <Button
+                        android:id="@+id/btnStartNY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnHY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnHY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutHY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descHY" />
+
+                    <Button
+                        android:id="@+id/btnStartHY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnBY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnBY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutBY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descBY" />
+
+                    <Button
+                        android:id="@+id/btnStartBY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnMY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnMY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutMY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descMY" />
+
+                    <Button
+                        android:id="@+id/btnStartMY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnPY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnPY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutPY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descPY" />
+
+                    <Button
+                        android:id="@+id/btnStartPY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnRY"
+                    style="@style/CategoryButtonStyle"
+                    android:shadowColor="#D900FF"
+                    android:shadowRadius="15"
+                    android:text="@string/btnRY" />
+
+                <LinearLayout
+                    android:id="@+id/descLayoutRY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="180dp"
+                    android:layout_marginTop="@dimen/margin_small"
+                    android:background="@drawable/yoon_cat"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/DescriptionTextStyle"
+                        android:text="@string/descRY" />
+
+                    <Button
+                        android:id="@+id/btnStartRY"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/auth_input_height"
+                        android:text="@string/btnStart"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/text_body_medium"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnEnding"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/app_bar_height"
+                android:layout_marginTop="@dimen/margin_medium"
+                android:background="@drawable/leaderboard_button"
+                android:fontFamily="@font/pixelify_sans"
+                android:text="@string/btnEnding"
+                android:textColor="#FFEB3B"
+                android:textSize="@dimen/text_body_medium"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:backgroundTint="@null"
+                android:maxWidth="@dimen/button_max_width" />
+
+            <Button
+                android:id="@+id/btnLogOut"
+                style="@style/Widget.Material3.ExtendedFloatingActionButton.Primary"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/auth_input_height"
+                android:backgroundTint="#1EFF0000"
+                android:fontFamily="@font/pixelify_sans"
+                android:text="@string/btnLogOut"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_body_small"
+                android:textStyle="bold|italic"
+                app:icon="@drawable/home"
+                app:iconTint="#FFFFFF"
+                tools:ignore="TextContrastCheck" />
+
+            <Button
+                android:id="@+id/btnDeleteAccount"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small"
+                android:fontFamily="@font/pixelify_sans"
+                android:text="@string/btnDeleteAccount"
+                android:textColor="#FF5555"
+                android:textSize="@dimen/text_body_small"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainIntroLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".IntroActivity">
+
+    <include layout="@layout/content_scrolling" />
+
+    <TextView
+        android:id="@+id/txtSkipHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="@dimen/margin_large"
+        android:text="@string/btnSkip"
+        android:textColor="#80FFFFFF"
+        android:textSize="@dimen/text_body_small"
+        tools:ignore="TextContrastCheck" />
+
+</FrameLayout>

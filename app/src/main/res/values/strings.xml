@@ -1,0 +1,225 @@
+<resources>
+    <!-- SplashActivity -->
+    <string name="app_name">Hira Hero</string>
+    <string name="imgName">Hira Hero</string>
+    <string name="txtName">平仮ヒーロー</string>
+    <string name="txtPercent">0%</string>
+    <string name="_0">0%</string>
+    <string name="flashView">Flash View</string>
+    <string name="imgFlashHero">Meme Image</string>
+    <string name="bgView">bgView</string>
+    <string name="splashRoot">splashRoot</string>
+    <string name="progressBar">progressBar</string>
+    <string name="txtTitle">txtTitle</string>
+    <string name="main_layout">main_layout</string>
+
+    <!-- AuthActivity -->
+    <string name="layoutLogin">Login | ログイン</string>
+    <string name="btnLogin">Sign in | サインイン</string>
+    <string name="logPassword">Password | パスワード</string>
+    <string name="logUsername">Username | ユーザー名</string>
+    <string name="layoutRegister">Register | 登録</string>
+    <string name="btnRegister">Create Account | アカウントを作成</string>
+    <string name="regPassword">Create Password | パスワードを作成</string>
+    <string name="regUsername">Create Username | ユーザー名を作成</string>
+
+    <!--IntroActivity -->
+    <string name="txtIntroStory">The Hiragana Universe is vast, but peace came to an end when a mysterious, erasing darkness swept through its five great realms. Long time ago in the winter of the Great Silence, the catastrophic event hits the main capital.
+        The Hira Kingdom, which is the homeland of humanity and the birthplace of the Hira Hero, falls under sudden attack. The Dark Overlord targets the cultural essence of the universe by actively wiping out language and memory. The iconic castle and its
+        surrounding vibrant flower fields are engulfed in a magical fire that feeds on the citizens\' ability to express themselves. As the smoke rises, the people completely lose their words and memories, leaving the kingdom on the brink of total erasure.
+        Standing at the edge of this burning ruin, the Hira Hero raises a mystical staff capable of channeling the fundamental sounds of the universe. To stop this linguistic apocalypse, the hero vows to journey across the Hiragana Universe, seeking out the
+        corrupted castles of the neighboring realms to restore what was stolen.\n\n
+        The main journey takes the hero through the distinct territories of the universe to confront the forces of forgetfulness at their core. The hero travels to the Seion Kingdom to restore the pure, unvoiced sounds that form the foundation of all speech.
+        Next, the journey leads to the Dakuon Kingdom, where the hero must purify the heavy, voiced elements that have been warped by the darkness. The quest continues into the Handakuon Kingdom to reclaim the sharp, semi-voiced magic, before finally reaching the Yoon Kingdom,
+        where contracted sounds are unlocked to bring complexity and nuance back to the world. In each kingdom, drawing the correct characters allows the hero to vanquish the speech-blocking monsters and breathe life back into the blighted lands.\n\n\n\n</string>
+
+    <!-- MainActivity -->
+    <string name="startBtn">Game Start\nゲーム開始</string>
+    <string name="btnStart">Start</string>
+    <string name="imgBackground">Background</string>
+    <string name="btnCloseTutorial">Close</string>
+    <string name="imgHero">hirahiro_model</string>
+
+    <!-- ModeActivity -->
+    <string name="txtModeTitle">Game Mode\nゲームモード</string>
+    <string name="txtModeSelect">Select Mode | モードを選択:</string>
+    <string name="imgBrickBackground">brickBackground</string>
+    <string name="btnLogOut">Log Out | ログアウト</string>
+    <string name="btnDeleteAccount">Delete Account | アカウントを削除</string>
+    <string name="txtDeleteAccountMessage">Are you sure you want to delete your account? This action cannot be undone.</string>
+    <string name="btnTutorial" />
+    <string name="layoutTutorial">Tutorial Layout</string>
+    <string name="imgGamePlay">Tutorial GamePlay</string>
+    <string name="imgTutorial">Tutorial Button</string>
+    <string name="txtSeion">SEION CASTLE 清音城</string>
+    <string name="btnSeion">SEION | 清音</string>
+    <string name="descSeion">ORIGIN 起源:\nSEION KINGDOM 清音王國\n
+                            NICKNAME 呼び名:\nVoiceless Monster 静音怪物\n
+                            TRAITS 特性:\nNo diacritics (dots or quotation marks) 濁点なし</string>
+    <string name="imgDescSeion">Seion Description Background</string>
+    <string name="layoutSeionCategories">SEION MONSTERS</string>
+
+    <!-- SEION -->
+    <string name="txtA">A-CLASS</string>
+    <string name="descA">Active Cure 効果の治療 :\nあ、い、う、え、お</string>
+    <string name="txtK">K-CLASS</string>
+    <string name="descK">Active Cure 効果の治療 :\nか、き、く、け、こ</string>
+    <string name="txtS">S-CLASS</string>
+    <string name="descS">Active Cure 効果の治療 :\nさ、し、す、せ、そ</string>
+    <string name="txtT">T-CLASS</string>
+    <string name="descT">Active Cure 効果の治療 :\nた、ち、つ、て、と</string>
+    <string name="txtN">N-CLASS</string>
+    <string name="descN">Active Cure 効果の治療 :\nな、に、ぬ、ね、の</string>
+    <string name="txtH">H-CLASS</string>
+    <string name="descH">Active Cure 効果の治療 :\nは、ひ、ふ、へ、ほ</string>
+    <string name="txtM">M-CLASS</string>
+    <string name="descM">Active Cure 効果の治療 :\nま、み、む、め、も</string>
+    <string name="txtY">Y-CLASS</string>
+    <string name="descY">Active Cure 効果の治療 :\nや、ゆ、よ</string>
+    <string name="txtR">R-CLASS</string>
+    <string name="descR">Active Cure 効果の治療 :\nら、り、る、れ、ろ</string>
+    <string name="txtWN">W+N-CLASS</string>
+    <string name="descWN">Active Cure 効果の治療 :\nわ、を、ん</string>
+    <string name="btnA">A-CLASS</string>
+    <string name="btnK">K-CLASS</string>
+    <string name="btnS">S-CLASS</string>
+    <string name="btnT">T-CLASS</string>
+    <string name="btnN">N-CLASS</string>
+    <string name="btnH">H-CLASS</string>
+    <string name="btnM">M-CLASS</string>
+    <string name="btnY">Y-CLASS</string>
+    <string name="btnR">R-CLASS</string>
+    <string name="btnWN">W+N-CLASS</string>
+
+    <string name="txtDakuon">DAKUON CASTLE 濁音城</string>
+    <string name="btnDakuon">DAKUON | 濁音</string>
+    <string name="layoutDakuonCategories">DAKUON MONSTERS</string>
+    <string name="descDakuon">ORIGIN 起源:\nDAKUON KINGDOM 濁音王國\n
+                                NICKNAME 呼び名:\nVoiced Monster 声音怪物\n
+                                TRAITS 特性:\nHave two small dots (\") in the top right 右上に二つの小さな点（\"）を置く</string>
+    <string name="imgDescDakuon">Dakuon Description Background</string>
+
+    <!-- DAKUON -->
+    <string name="txtG">G-CLASS</string>
+    <string name="descG">Active Cure 効果の治療 :\nが、ぎぐ、げ、ご</string>
+    <string name="txtZ">Z-CLASS</string>
+    <string name="descZ">Active Cure 効果の治療 :\nざ、じ、ず、ぜ、ぞ</string>
+    <string name="txtD">D-CLASS</string>
+    <string name="descD">Active Cure 効果の治療 :\nだ、ぢ、づ、で、ど</string>
+    <string name="txtB">B-CLASS</string>
+    <string name="descB">Active Cure 効果の治療 :\nば、び、ぶ、べ、ぼ</string>
+    <string name="btnG">G-CLASS</string>
+    <string name="btnZ">Z-CLASS</string>
+    <string name="btnD">D-CLASS</string>
+    <string name="btnB">B-CLASS</string>
+
+    <string name="txtHandakuon">HANDAKUON CASTLE 半濁音城</string>
+    <string name="btnHandakuon">HANDAKUON | 半濁音</string>
+    <string name="layoutHandakuonCategories">HANDAKUON MONSTERS</string>
+    <string name="descHandakuon">ORIGIN 起源:\nHANDAKUON KINGDOM 半濁音王國\n
+                                NICKNAME 呼び名:\nHalf-Voiced Monster 半声音怪物\n
+                                TRAITS 特性:\nHave a small circle (°) in the top right 右上に小さな円（°）を付ける</string>
+    <string name="imgDescHandakuon">Handakuon Description Background</string>
+
+    <!-- HANDAKUON -->
+    <string name="txtP">P-CLASS</string>
+    <string name="descP">Active Cure 効果の治療 :\nぱ、ぴ、ぷ、ぺ、ぽ</string>
+    <string name="btnP">P-CLASS</string>
+
+    <string name="txtYoon">YOON CASTLE 拗音城</string>
+    <string name="btnYoon">YOON | 拗音</string>
+    <string name="layoutYoonCategories">YOON MONSTERS</string>
+    <string name="descYoon">ORIGIN 起源:\nYOON KINGDOM 拗音王國\n
+                            NICKNAME 呼び名:\nContracted Sound Monster 収縮音怪物\n
+                            TRAITS 特性:\nThey\'re not alone 彼らは一人ではない</string>
+    <string name="imgDescYoon">Yoon Description Background</string>
+
+    <!-- YOON -->
+    <string name="txtKY">KY-CLASS</string>
+    <string name="descKY">Active Cure 効果の治療 :\nきゃ、きゅ、きょ</string>
+    <string name="txtGY">GY-CLASS</string>
+    <string name="descGY">Active Cure 効果の治療 :\nぎゃ、ぎゅ、ぎょ</string>
+    <string name="txtSH">SH-CLASS</string>
+    <string name="descSH">Active Cure 効果の治療 :\nしゃ、しゅ、しょ</string>
+    <string name="txtJ">J-CLASS</string>
+    <string name="descJ">Active Cure 効果の治療 :\nじゃ、じゅ、じょ</string>
+    <string name="txtCH">CH-CLASS</string>
+    <string name="descCH">Active Cure 効果の治療 :\nちゃ、ちゅ、ちょ</string>
+    <string name="txtNY">NY-CLASS</string>
+    <string name="descNY">Active Cure 効果の治療 :\nにゃ、にゅ、にょ</string>
+    <string name="txtHY">HY-CLASS</string>
+    <string name="descHY">Active Cure 効果の治療 :\nひゃ、ひゅ、ひょ</string>
+    <string name="txtBY">BY-CLASS</string>
+    <string name="descBY">Active Cure 効果の治療 :\nびゃ、びゅ、びょ</string>
+    <string name="txtMY">MY-CLASS</string>
+    <string name="descMY">Active Cure 効果の治療 :\nみゃ、みゅ、みょ</string>
+    <string name="txtPY">PY-CLASS</string>
+    <string name="descPY">Active Cure 効果の治療 :\nぴゃ、ぴゅ、ぴょ</string>
+    <string name="txtRY">RY-CLASS</string>
+    <string name="descRY">Active Cure 効果の治療 :\nりゃ、りゅ、りょ</string>
+    <string name="btnKY">KY-CLASS</string>
+    <string name="btnGY">GY-CLASS</string>
+    <string name="btnSH">SH-CLASS</string>
+    <string name="btnJ">J-CLASS</string>
+    <string name="btnCH">CH-CLASS</string>
+    <string name="btnNY">NY-CLASS</string>
+    <string name="btnHY">HY-CLASS</string>
+    <string name="btnBY">BY-CLASS</string>
+    <string name="btnMY">MY-CLASS</string>
+    <string name="btnPY">PY-CLASS</string>
+    <string name="btnRY">RY-CLASS</string>
+
+    <!-- Ending Scene -->
+    <string name="btnEnding">Aftertale</string>
+    <string name="txtEnding">After successfully breaching the final stronghold and unleashing a massive wave of linguistic magic, the hero completely snuffs out the erasing flames. The universe is instantly saved, fading into a peaceful dawn where a lush, colorful flower field blooms beautifully under a calm sky. The magic works perfectly, and the citizens of all five kingdoms suddenly regain their voices, their cultures, and their personal memories. However, the cost of restoring the collective memory of the universe required the hero to sacrifice his own. The villagers remember exactly who they are, but no one recognizes the savior who saved them. Unable to find the words to communicate or remember his own identity, the hero sits alone on the grass, facing away from the bustling kingdoms and looking into the far distance with a deep sense of disappointment and silent melancholy.</string>
+
+    <!--ActivityChallenge-->
+    <string name="txtScore">Score: 0</string>
+    <string name="txtTimer">60</string>
+    <string name="pause_title">Game Paused</string>
+    <string name="pause_message">Choose an action:</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_home">Home</string>
+    <string name="desc_pause">Pause Game</string>
+
+    <!--ActivityGameResult-->
+    <string name="btnHome">HOME メニュー</string>
+    <string name="btnNext">NEXT 次</string>
+    <string name="btnRetry">RETRY リトライ</string>
+    <string name="imgGameOver">Game Over Background</string>
+    <string name="imgVictory">Victory Background</string>
+    <string name="txtGameOver">GAME OVER\n失敗</string>
+    <string name="txtVictory">VICTORY\n勝利</string>
+    <string name="txtFinalScore">SCORE: %d</string>
+    <string name="txtCategoryReached">CATEGORY: %s</string>
+
+    <!-- FragmentActivities -->
+    <string name="txtLeaderboardTitle">LEADERBOARD\nランキング表</string>
+    <string name="btnReturn">RETURN 戻る</string>
+    <string name="imgGoblin">goblin_image</string>
+    <string name="txtMonsterChar">あ</string>
+    <string name="btnLeaderboard">Leaderboard</string>
+    <string name="btnLeaderboardFrac">Leaderboard</string>
+    <string name="btnModeSelectFrac">Mode Select</string>
+    <string name="btnTutorialFrac">Tutorial</string>
+    <string name="txtTotalKills">0</string>
+    <string name="txtTotalScores">0</string>
+    <string name="txtUsername">User</string>
+    <string name="title_activity_intro">IntroActivity</string>
+    <string name="action_settings">Settings</string>
+    <string name="btnSkip">Tap anywhere to skip</string>
+    <string name="txtCancel">CANCEL</string>
+    <string name="txtConfirm">CONFIRM</string>
+    <string name="txtLogOutMessage">Do you want to log out?</string>
+    <string name="tutorialLayout">Scrolling Tutorial Layout</string>
+    <string name="txtMap">Map 地図</string>
+    <string name="txtTutorial">Guide 攻略本</string>
+    <string name="gifSeion">Seion Map</string>
+    <string name="gifDakuon">Dakuon and Handakuon Map</string>
+    <string name="gifYoon">Yoon Map</string>
+    <string name="tvKills">Kills: 0</string>
+    <string name="tvRank">1</string>
+    <string name="tvScore">1000 pts</string>
+    <string name="tvUsername">Username</string>
+</resources>

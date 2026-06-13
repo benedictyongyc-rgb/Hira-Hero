@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxWidth="@dimen/content_max_width"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                app:layout_constraintWidth_max="@dimen/content_max_width">
+
+                <!-- THE SWITCH BUTTON GROUP -->
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/toggleGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_large"
+                    android:layout_marginBottom="@dimen/margin_large"
+                    app:checkedButton="@id/btnSelectLogin"
+                    app:singleSelection="true">
+
+                    <Button
+                        android:id="@+id/btnSelectLogin"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="@string/layoutLogin"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        tools:ignore="TextSizeCheck" />
+
+                    <Button
+                        android:id="@+id/btnSelectRegister"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="@string/layoutRegister"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        tools:ignore="TextSizeCheck,TouchTargetSizeCheck,VisualLintBounds" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                <!-- LOGIN FORM CONTAINER -->
+                <LinearLayout
+                    android:id="@+id/layoutLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="visible">
+
+                    <EditText
+                        android:id="@+id/logUsername"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:hint="@string/logUsername"
+                        android:inputType="text"
+                        android:minHeight="@dimen/auth_input_height"
+                        android:textColor="@color/white"
+                        android:textColorHint="#78909C"
+                        tools:ignore="VisualLintTextFieldSize" />
+
+                    <EditText
+                        android:id="@+id/logPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/margin_medium"
+                        android:autofillHints=""
+                        android:hint="@string/logPassword"
+                        android:inputType="textPassword"
+                        android:minHeight="@dimen/auth_input_height"
+                        android:textColor="@color/white"
+                        android:textColorHint="#78909C"
+                        tools:ignore="VisualLintTextFieldSize" />
+
+                    <Button
+                        android:id="@+id/btnLogin"
+                        style="@style/Widget.Material3.Button"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/margin_large"
+                        android:text="@string/btnLogin"
+                        android:textStyle="bold"
+                        tools:ignore="VisualLintButtonSize" />
+                </LinearLayout>
+
+                <!-- REGISTER FORM CONTAINER -->
+                <LinearLayout
+                    android:id="@+id/layoutRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <EditText
+                        android:id="@+id/regUsername"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:hint="@string/regUsername"
+                        android:inputType="text"
+                        android:minHeight="@dimen/auth_input_height"
+                        android:textColor="@color/white"
+                        android:textColorHint="#546E7A" />
+
+                    <EditText
+                        android:id="@+id/regPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/margin_medium"
+                        android:autofillHints=""
+                        android:hint="@string/regPassword"
+                        android:inputType="textPassword"
+                        android:minHeight="@dimen/auth_input_height"
+                        android:textColor="@color/white"
+                        android:textColorHint="#546E7A" />
+
+                    <Button
+                        android:id="@+id/btnRegister"
+                        style="@style/Widget.Material3.Button"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/margin_large"
+                        android:text="@string/btnRegister"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

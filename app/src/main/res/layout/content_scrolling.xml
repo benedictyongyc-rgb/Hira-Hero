@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/IntroScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/intro_background"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".IntroActivity"
+    tools:showIn="@layout/activity_intro">
+
+    <TextView
+        android:id="@+id/txtIntroStory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/story_padding_vertical"
+        android:paddingBottom="@dimen/story_padding_vertical"
+        android:paddingStart="@dimen/story_padding_horizontal"
+        android:paddingEnd="@dimen/story_padding_horizontal"
+        android:fontFamily="serif-monospace"
+        android:shadowColor="#000000"
+        android:shadowRadius="8"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:text="@string/txtIntroStory"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="@dimen/story_text_size"
+        android:lineSpacingExtra="@dimen/story_line_spacing"
+        android:textStyle="bold" />
+
+</androidx.core.widget.NestedScrollView>

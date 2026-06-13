@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#80FFFFFF">
+    <item>
+        <selector>
+            <!-- Focused/Hover state (if using a mouse/keyboard or D-pad) -->
+            <item android:state_focused="true">
+                <shape android:shape="rectangle">
+                    <corners android:radius="40dp" />
+                    <solid android:color="#FFD700" />
+                    <stroke android:width="4dp" android:color="#FFFFFF" />
+                </shape>
+            </item>
+            <!-- Pressed state -->
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <corners android:radius="40dp" />
+                    <solid android:color="#FFA500" />
+                    <stroke android:width="2dp" android:color="#FFFFFF" />
+                </shape>
+            </item>
+            <!-- Default state -->
+            <item>
+                <layer-list>
+                    <!-- Shadow/Glow effect -->
+                    <item>
+                        <shape android:shape="rectangle">
+                            <corners android:radius="40dp" />
+                            <solid android:color="#40000000" />
+                        </shape>
+                    </item>
+                    <!-- Main button body -->
+                    <item android:bottom="4dp" android:right="2dp">
+                        <shape android:shape="rectangle">
+                            <corners android:radius="40dp" />
+                            <gradient
+                                android:startColor="#FF4500"
+                                android:endColor="#FF8C00"
+                                android:angle="45" />
+                            <stroke android:width="2dp" android:color="#FFFFFF" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+        </selector>
+    </item>
+</ripple>

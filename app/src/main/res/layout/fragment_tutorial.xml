@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ConstraintLayoutTutorial"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/brick_background">
+
+    <ScrollView
+        android:id="@+id/tutorialScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <!-- 1. Tutorial Title -->
+            <TextView
+                android:id="@+id/txtTutorial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/gajraj_one"
+                android:text="@string/txtTutorial"
+                android:textAlignment="center"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_title_large"
+                android:textStyle="bold" />
+
+            <!-- 2. Tutorial Image -->
+            <ImageView
+                android:id="@+id/imgTutorial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_medium"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/imgTutorial"
+                android:scaleType="fitCenter"
+                android:src="@drawable/tutorial_gameplay"
+                tools:ignore="ImageContrastCheck,RedundantDescriptionCheck" />
+
+            <!-- 3. Map Section Title -->
+            <TextView
+                android:id="@+id/txtMap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_large"
+                android:fontFamily="@font/gajraj_one"
+                android:text="@string/txtMap"
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_title_medium"
+                android:textStyle="bold" />
+
+            <!-- 4. Seion Map GIF -->
+            <ImageView
+                android:id="@+id/gifSeion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_medium"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/gifSeion"
+                android:scaleType="fitCenter"
+                android:src="@drawable/seion_map" />
+
+            <!-- 5. Dakuon Map GIF -->
+            <ImageView
+                android:id="@+id/gifDakuon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_medium"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/gifDakuon"
+                android:scaleType="fitCenter"
+                android:src="@drawable/dakuon_handakuon_map" />
+
+            <!-- 6. Yoon Map GIF -->
+            <ImageView
+                android:id="@+id/gifYoon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_medium"
+                android:layout_marginBottom="@dimen/margin_large"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/gifYoon"
+                android:scaleType="fitCenter"
+                android:src="@drawable/yoon_map" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
